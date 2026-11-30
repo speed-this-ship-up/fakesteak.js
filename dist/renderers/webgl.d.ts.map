@@ -1,0 +1,1 @@
+{"version":3,"file":"webgl.d.ts","sourceRoot":"","sources":["../../src/renderers/webgl.ts"],"names":[],"mappings":"AAGA,OAAO,KAAK,EAAE,UAAU,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,aAAa,CAAC;AA2GtE,wBAAgB,mBAAmB,CAClC,MAAM,EAAE,iBAAiB,EACzB,aAAa,EAAE,UAAU,EACzB,IAAI,EAAE,OAAO,CAAC,YAAY,EAAE,QAAQ,GAAG,OAAO,CAAC,EAC/C,aAAa,CAAC,EAAE,MAAM,IAAI,GACxB,QAAQ,GAAG,IAAI,CA8LjB"}

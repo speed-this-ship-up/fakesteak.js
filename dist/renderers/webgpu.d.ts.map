@@ -1,0 +1,1 @@
+{"version":3,"file":"webgpu.d.ts","sourceRoot":"","sources":["../../src/renderers/webgpu.ts"],"names":[],"mappings":"AAEA,OAAO,KAAK,EAAE,UAAU,EAAE,QAAQ,EAAE,MAAM,aAAa,CAAC;AAqFxD,wBAAsB,oBAAoB,CACzC,MAAM,EAAE,iBAAiB,EACzB,aAAa,EAAE,UAAU,EACzB,YAAY,CAAC,EAAE,MAAM,IAAI,GACvB,OAAO,CAAC,QAAQ,GAAG,IAAI,CAAC,CAmK1B"}
